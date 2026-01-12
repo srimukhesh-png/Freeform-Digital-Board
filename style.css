@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+#toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #222;
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+  z-index: 100;
+}
+
+#toolbar button, #toolbar select {
+  padding: 6px 10px;
+  border: none;
+  cursor: pointer;
+}
+
+#viewport {
+  position: absolute;
+  top: 45px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+#canvas {
+  position: absolute;
+  width: 5000px;
+  height: 5000px;
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, #ddd 1px, transparent 1px),
+    linear-gradient(to bottom, #ddd 1px, transparent 1px);
+  transform-origin: 0 0;
+}
+
+.pin {
+  position: absolute;
+  background: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: grab;
+  box-shadow: 0 4px 8px rgba(0,0,0,.2);
+}
+
+.pin textarea {
+  width: 200px;
+  height: 100px;
+  border: none;
+  resize: none;
+  outline: none;
+}
+
+.pin img {
+  max-width: 200px;
+  display: block;
+  pointer-events: none;
+}

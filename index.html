@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Digital Pin Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="toolbar">
+  <button id="addText">➕ Text</button>
+  <button id="addImage">🖼️ Image</button>
+  <button id="undo">↩ Undo</button>
+  <button id="redo">↪ Redo</button>
+  <button id="saveSnap">💾 Save Snapshot</button>
+  <select id="snapshots"></select>
+</div>
+
+<div id="viewport">
+  <div id="canvas"></div>
+</div>
+
+<input type="file" id="imageInput" accept="image/*" hidden>
+
+<script src="script.js"></script>
+</body>
+</html>
